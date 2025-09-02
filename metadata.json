@@ -1,0 +1,5 @@
+{
+  "name": "AI Portrait Stylist",
+  "description": "Generate a high-quality, ultra-realistic portrait of an elegant Indian woman, automatically adorned with jewelry from an uploaded image. Customize the model's age, dress, background, and camera angle for the perfect shot.",
+  "requestFramePermissions": []
+}
